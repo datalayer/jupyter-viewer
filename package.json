@@ -92,7 +92,7 @@
     "react-layout-masonry": "^1.1.0",
     "react-router-dom": "7.18.3",
     "styled-components": "^5.3.10",
-    "zustand": "^4.4.1"
+    "zustand": "^4.5.7"
   },
   "devDependencies": {
     "@babel/core": "^7.21.0",
